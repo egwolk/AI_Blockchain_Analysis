@@ -42,7 +42,12 @@ function App() {
         </thead>
         <tbody>
           {results.map((row, index) => (
-            <tr key={index}>
+            <tr key={index}
+                style={{
+                  backgroundColor:
+                    row.risk_flag === "High Risk" ? "#ffcccc" : "white",
+                }}
+              >
               <td>{row.project_id}</td>
               <td>{row.contractor}</td>
               <td>{row.bid_amount}</td>
