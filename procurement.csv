@@ -1,0 +1,5 @@
+project_id,contractor,bid_amount,avg_cost,project_type
+1,ABC Corp,1000000,950000,road
+2,XYZ Corp,5000000,1200000,bridge
+3,ABC Corp,980000,970000,road
+4,LMN Corp,5050000,1100000,bridge
